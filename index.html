@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>English Arcade</title>
+<meta name="claude:search" content="Аркада игр для урока английского B1-B2: Квиз-доска, Блиц, Лестница, крестики-нолики, гонка, поиск ошибок, чтение, сборка предложений, пары, угадай слово, анаграммы, Alias. Команды с цветами, общий счёт урока, колесо выбора отвечающего и случайная игра. Плотные цвета, объёмные кнопки, маскоты команд.">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&family=Bungee&family=Oswald:wght@500;700&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<header>
+  <button class="logo" id="home" aria-label="English Arcade, все игры"><span class="mark" aria-hidden="true">EA</span><span>English Arcade</span></button>
+  <span id="title"></span>
+  <button class="tool" id="wheelTop">Колесо</button>
+  <button class="tool" id="motion">Анимации</button>
+  <button class="tool" id="sound">Звук</button>
+  <button class="tool" id="full">Во весь экран</button>
+</header>
+<main id="app"></main>
+<div class="modal" id="modal" hidden></div>
+<script src="data-base.js"></script>
+<script src="data.js"></script>
+<script src="core.js"></script>
+<script src="games-quiz.js"></script>
+<script src="games-words.js"></script>
+</body>
+</html>
